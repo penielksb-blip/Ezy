@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biographie - Ezy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #eef1f6;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        /* ===== TITRES ===== */
+        h1 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h1::after {
+            content: "";
+            width: 60px;
+            height: 4px;
+            background: #1e3c72;
+            display: block;
+            margin: 10px auto 0;
+            border-radius: 10px;
+        }
+
+        /* ===== SECTIONS ===== */
+        .section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 80px;
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 0.9s ease;
+        }
+
+        .section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== IMAGES ===== */
+        .section img {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            transition: transform 0.4s;
+        }
+
+        .section img:hover {
+            transform: scale(1.07);
+        }
+
+        /* ===== TEXTE ===== */
+        .section p {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            flex: 1;
+        }
+
+        /* ===== TABLEAU ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #1e3c72;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:hover {
+            background: #eef3ff;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .section,
+            .section.reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .section img {
+                width: 190px;
+                height: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Bienvenue sur mon site personnel</h1>
+
+    <div class="section">
+        <img src="e5.jpeg" alt="Photo de Ezy Mwenda">
+        <p>
+            Monsieur Kasongo Mwenda Ezy, né le 11 juillet 2007 à Luena.<br>
+           Fils de Mr Luboya kabemba Jean-Claude et Mme Kasongo Mujinga Francine .<br>
+           Tous de nationalité congolaise  .<br>
+          Père était agent de la Gecamines au département d'électricité il est décédé depuis 10 Février 2022.<br>  
+
+Francine Kasongo est secrétaire à la direction divisionnaire de l'antenne sernie/ enseignement.Ezy est un fils hors mariage qui est seul du côté de sa mère ayant deux grandes sœurs dont l'aîné est Mechalla Irdegarde et Lucie Kabongo et un petit frère qui est le Cadet Nelson madika ainsi le père d'ezy avait une autre femme qui avait uniquement quatre garçons et tous étaient plus grands que leur frère Ezy Mwenda dont l'aîné était Gassman Muleya, Grosmy Mwema, Obed kabamba et pasta Mbayo qui est leur cadet mais plus grand que Ezy Mwenda 
+</p>
+    </div>
+
+    <h1>Mon parcours scolaire</h1>
+
+    <div class="section reverse">
+        <img src="e4.jpeg" alt="parcours scolaire">
+        <p>
+            Mr Ezy Kasongo a fait ses études maternelles à EM la source de la Gecamines SA, évoluant à l'école primaire EP1 Mwidya de l'église catholique,<br>
+            Il a également fait ses études humanitaires à l'institut Makala de la Gecamines SA, où il a eu son diplôme d'Etat dans l'option de la construction industrielle avec 69%,<br>
+           Et présentement il est étudiant à l'école supérieure des ingénieurs industriels ESI dans la promotion préparatoire à l'université de Lubumbashi ,<br>
+           Dans la province du haut Katanga en RD Congo .
+        </p>
+    </div>
+
+    <h1>Mon rêve</h1>
+
+    <div class="section">
+        <img src="e3.jpeg" alt="Mon rêve">
+        <p>
+            Un jeune comme moi doit avoir un rêve.<br>
+            Pour l'édification de son futur, ainsi Mr Ezy Mwenda est aussi technicien en bâtiment ,<br>
+            Capable de continuer en génie civil et selon les besoins ,<br>
+           Je dois énormément être un grand ingénieur civil,<br>
+            utile dans l'avenir.
+        </p>
+    </div>
+
+    <h1>Mon objectif</h1>
+
+    <div class="section reverse">
+        <img src="e1.jpeg" alt="Mon objectif">
+        <p>
+            Naître chaque minute dans le domaine technique, innover, avoir des        expériences,<br>.                         qualifiant un ingénieur,<br>
+            En inventant et en apprenant, tout est possible pour moi d'ériger et d'interpréter un plan dans n'importe quel cas. Je dois me faire ingénieur pour de vrai et aider les différentes sociétés à leur développement durable compte tenu de ma vie future.
+        </p>
+    </div>
+
+    <h1>Moi aujourd'hui</h1>
+
+    <div class="section">
+        <img src="e2.jpeg" alt="Moi aujourd'hui">
+        <p>
+            Être réaliste et visionnaire dans la technique est une chose bien pensée ,<br>
+           ainsi qu'aujourd'hui dans le parcours.<br>
+            je souhaite grandir plus vite pour pouvoir raisonner ensemble avec nos aînés scientifiques et pourquoi pas résoudre certains problèmes du domaine .
+        </p>
+    </div>
+
+           <h1>TABLEAU A 16 LIGNES ET 4 COLONNES</h1>
+<table>
+<tr>
+<th>Colonne 1</th><th>Colonne 2</th><th>Colonne 3</th><th>Colonne 4</th>
+</tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</section>
+        </table>
+    </div>
+
+</div>
+
+<!-- ===== ANIMATION AU SCROLL ===== -->
+<script>
+    const sections = document.querySelectorAll(".section");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+</script>
+
+</body>
+</html>
